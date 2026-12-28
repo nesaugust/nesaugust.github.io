@@ -110,7 +110,7 @@ section h2 { font-size: clamp(2.4rem, 5vw, 4rem); }
       <div>
         <p class="location">Sydney, Australia</p>
         <h1>Agnes Jeni Makay</h1>
-        <h2>Data Analyst| Data Scienctist | Business Analysis</h2>
+        <h2>Data Analyst | Data Scientist | Business Analyst</h2>
         <p>I work with survey and business data, from checking data quality to building dashboards and explaining findings to stakeholders.</p>
         <div class="actions">
           <a class="button primary" href="#data-analytics">Explore projects</a>
@@ -139,13 +139,13 @@ section h2 { font-size: clamp(2.4rem, 5vw, 4rem); }
           <h3>Global Economic Prediction</h3>
           <dl class="case">
             <div><dt>Problem</dt><dd>Economic indicators are difficult to compare consistently across countries and years.</dd></div>
-            <div><dt>Solution</dt><dd>A Power BI report covers historical indicators. The Streamlit dashboard adds inflation estimates, recession-risk indicators, anomaly flags and country groupings.</dd></div>
-            <div><dt>Data analysed</dt><dd>2,053 country-year records across 74 countries, spanning 1999–2026 in the final modelling dataset. The recession classifier used 411 records for testing.</dd></div>
-            <div><dt>Methodology</dt><dd>Cleaned and merged country-year records covering GDP, inflation, unemployment, trade, exchange rates and other financial indicators. Handled missing values, explored trends and correlations, and created economic scores, lagged variables and three-year rolling features.</dd></div>
-            <div><dt>Machine learning models</dt><dd>Random Forest Regressor for inflation, class-weighted Random Forest Classifier for a rule-based recession indicator, Isolation Forest for unusual observations, and K-Means (four clusters) for country segmentation. PCA projects the clusters onto two dimensions. The separate three-year trend projection compounds recent average growth.</dd></div>
-            <div><dt>Evaluation &amp; selection</dt><dd>The inflation model recorded MAE 0.144, RMSE 0.587 and R² 0.485 on the notebook’s test split. The recession classifier matched its rule-based labels in the test split, where the inputs included the same GDP growth and unemployment used to define those labels. The notebook reports results by task.</dd></div>
+            <div><dt>Solution</dt><dd>A Power BI report covers historical indicators. The Streamlit dashboard compares countries and adds an inflation estimate, relative risk scores, anomaly flags and country groupings.</dd></div>
+            <div><dt>Data analysed</dt><dd>2,254 country-year records across 87 countries, from 1998 to 2025.</dd></div>
+            <div><dt>Methodology</dt><dd>Merged 11 indicator workbooks, removed regional totals that double-count countries, calculated growth within each country, and kept missing values visible. Eight automated checks run before any output is written.</dd></div>
+            <div><dt>Machine learning models</dt><dd>Random Forest models predict next-year core inflation and GDP contraction. Isolation Forest flags unusual country-years, and K-Means groups countries with similar conditions.</dd></div>
+            <div><dt>Evaluation &amp; selection</dt><dd>Each test year was predicted using earlier years only. The inflation model’s mean error was 1.18 percentage points, close to the 1.21 from assuming no change. The contraction model did not beat a simple ranking, so it is not used in the dashboard.</dd></div>
           </dl>
-          <div class="links"><a class="demo-link" href="https://global-economic-prediction-dashboard-qldrufuvmj3v8khn6mjged.streamlit.app/">Open Streamlit demo ↗</a> <a href="https://github.com/nesaugust/global-economic-prediction-dashboard/blob/main/data_modelling.ipynb">Modelling code ↗</a> <a href="https://github.com/nesaugust/global-economic-prediction-dashboard">View project on GitHub ↗</a></div>
+          <div class="links"><a class="demo-link" href="https://global-economic-prediction-dashboard-qldrufuvmj3v8khn6mjged.streamlit.app/">Open Streamlit demo ↗</a> <a href="https://github.com/nesaugust/global-economic-prediction-dashboard/blob/main/pipeline/run.py">Modelling code ↗</a> <a href="https://github.com/nesaugust/global-economic-prediction-dashboard">View project on GitHub ↗</a></div>
         </div>
       </article>
       <article class="card">
@@ -158,7 +158,7 @@ section h2 { font-size: clamp(2.4rem, 5vw, 4rem); }
             <div><dt>Data analysed</dt><dd>Unit: individual developer survey response. The source survey had over 65,000 respondents from 185 countries. Dashboard counts vary by filter and question.</dd></div>
             <div><dt>Methodology</dt><dd>Load the cleaned survey CSV in R, exclude missing values where needed and split multi-select role and language answers. Summarise responses by country and developer role with dplyr, show salary patterns and response counts with ggplot2 and Leaflet, and export filtered results to CSV or Excel. Language-interest counts describe what respondents want to work with.</dd></div>
           </dl>
-          <div class="links"><a href="https://github.com/nesaugust/Global-Tech-Insight-2024">GitHub repository ↗</a> <a href="https://github.com/nesaugust/Global-Tech-Insight-2024/blob/main/Global%20Tech%20Insight%202024/app.R">R Shiny source ↗</a> <a href="https://agnesmakayy.shinyapps.io/cleanstack">Open Shiny app ↗</a></div>
+          <div class="links"><a href="https://agnesmakayy.shinyapps.io/cleanstack">Open Shiny app ↗</a></div>
         </div>
       </article>
     </div>
@@ -178,7 +178,7 @@ section h2 { font-size: clamp(2.4rem, 5vw, 4rem); }
             <div><dt>Solution</dt><dd>Built a three-page Power BI report covering loyalty KPIs, customer value segments, and churn and retention.</dd></div>
             <div><dt>Data analysed</dt><dd>3,214 loyalty programme customers. Purchase and redemption activity is analysed at the customer level.</dd></div>
             <div><dt>Methodology</dt><dd>Combine member, purchase and redemption records. Use DAX to summarise activity, revenue and redemption. Segment customers by recency, frequency and monetary value (RFM), and use customer lifetime value (CLV) tiers to compare revenue contribution.</dd></div>
-            <div><dt>Findings</dt><dd>Of 3,214 customers, 782 had churned (24.33%), and 758 were classified as high risk. The top 20% generated 79.14% of revenue. These findings support separate campaigns for high-risk members and high-value Champions.</dd></div>
+            <div><dt>Findings</dt><dd>Of 3,214 customers, 782 had churned (24.33%), and the top 20% generated 79.14% of revenue. Python checks rebuild these figures from 128,799 purchases. A model using only 2018 purchase behaviour reached a ROC-AUC of 0.854 for 2019 churn; contacting the riskiest 20% would have reached 55% of churners.</dd></div>
           </dl>
           <div class="links"><a href="https://github.com/nesaugust/customer-loyalty-churn-analytics">View project on GitHub ↗</a></div>
         </div>
@@ -196,14 +196,14 @@ section h2 { font-size: clamp(2.4rem, 5vw, 4rem); }
           <div class="tags"><span>Python</span><span>XGBoost</span><span>Streamlit</span></div>
           <h3>BNPL Credit Risk Dashboard</h3>
           <dl class="case">
-            <div><dt>Problem</dt><dd>Credit risk teams need a consistent way to assess risk across buy now, pay later applications.</dd></div>
-            <div><dt>Solution</dt><dd>A Streamlit dashboard lets users explore credit risk predictions from a machine learning model.</dd></div>
-            <div><dt>Data analysed</dt><dd>10,345 BNPL records in the source dataset. The model comparison used 2,069 test records, including 808 defaults and 1,261 non-defaults.</dd></div>
-            <div><dt>Methodology</dt><dd>Handled missing values, removed unused IDs, converted booleans, one-hot encoded categorical variables and derived features from transaction dates. Explored financial and repayment patterns before training classifiers to predict default.</dd></div>
-            <div><dt>Machine learning models</dt><dd>Compared Logistic Regression, Random Forest, Gradient Boosting, AdaBoost, XGBoost and a Neural Network using accuracy, precision, recall, F1 and ROC-AUC.</dd></div>
-            <div><dt>Evaluation &amp; selection</dt><dd>XGBoost ranked first on ROC-AUC (0.7824), followed by Gradient Boosting (0.7800) and AdaBoost (0.7761). Logistic Regression led on F1 (0.5969) and recall (0.5891). The notebook selected XGBoost by ROC-AUC.</dd></div>
+            <div><dt>Problem</dt><dd>Credit risk teams need a consistent way to assess customers who already use buy now, pay later.</dd></div>
+            <div><dt>Solution</dt><dd>A Streamlit dashboard estimates a customer’s default risk and uses SHAP values to show which details raised or lowered it.</dd></div>
+            <div><dt>Data analysed</dt><dd>10,345 BNPL records, with 2,069 held out for testing. The dataset appears to be simulated.</dd></div>
+            <div><dt>Methodology</dt><dd>Ran 16 data checks, removed fields that exactly repeat other risk inputs, left out age and location for fairness, and one-hot encoded categories.</dd></div>
+            <div><dt>Machine learning models</dt><dd>Compared Logistic Regression, Random Forest, Gradient Boosting, AdaBoost, XGBoost and a Neural Network with five-fold cross-validation.</dd></div>
+            <div><dt>Evaluation &amp; selection</dt><dd>XGBoost had the highest cross-validated ROC-AUC (0.762), within noise of AdaBoost and Gradient Boosting, and scored 0.778 on the test set. A threshold of 0.37 catches 80% of defaults at 52% precision.</dd></div>
           </dl>
-          <div class="links"><a class="demo-link" href="https://bnpl-dashboard-quk85wuz7werjwk8jkkjsm.streamlit.app/">Open Streamlit demo ↗</a> <a href="https://github.com/nesaugust/bnpl-dashboard/blob/main/notebooks/Eda_Ml%20Model.ipynb">Modelling code ↗</a> 
+          <div class="links"><a class="demo-link" href="https://bnpl-dashboard-quk85wuz7werjwk8jkkjsm.streamlit.app/">Open Streamlit demo ↗</a> <a href="https://github.com/nesaugust/bnpl-dashboard/blob/main/bnpl/train.py">Modelling code ↗</a> 
 <a href="https://github.com/nesaugust/bnpl-dashboard">View code ↗</a></div>
         </div>
       </article>
@@ -212,12 +212,12 @@ section h2 { font-size: clamp(2.4rem, 5vw, 4rem); }
           <div class="tags"><span>Python</span><span>Streamlit</span></div>
           <h3>Air Quality Prediction</h3>
           <dl class="case">
-            <div><dt>Problem</dt><dd>Historical air quality readings show past conditions. Users also need a way to explore predicted conditions.</dd></div>
-            <div><dt>Solution</dt><dd>A Streamlit app makes air quality predictions accessible through an interactive dashboard.</dd></div>
-            <div><dt>Data analysed</dt><dd>Unit: hourly air-quality observation from a city. The training script samples up to 50,000 complete rows before the 80/20 split.</dd></div>
-            <div><dt>Methodology</dt><dd>Parsed hourly timestamps, extracted hour, day, month and day of week, and removed rows with missing values. Sampled up to 50,000 rows and used an 80/20 random split. The inputs include pollutant readings, UV index, European AQI and calendar features.</dd></div>
-            <div><dt>Machine learning models</dt><dd>The training script fits a Random Forest Regressor with 30 trees and a maximum depth of 12 to estimate PM2.5. It exports a compressed model for the Streamlit app.</dd></div>
-            <div><dt>Evaluation &amp; selection</dt><dd>The training script evaluates the selected Random Forest with MAE and R². It runs a single model configuration.</dd></div>
+            <div><dt>Problem</dt><dd>Not every air-quality site measures PM2.5. Can it be estimated from the other readings, even in a new city?</dd></div>
+            <div><dt>Solution</dt><dd>A Streamlit dashboard maps pollution in 29 cities and estimates PM2.5 from entered readings.</dd></div>
+            <div><dt>Data analysed</dt><dd>254,736 hourly observations from 29 cities over one year.</dd></div>
+            <div><dt>Methodology</dt><dd>Checked for gaps, duplicates and impossible readings. Excluded the European AQI because it is calculated partly from PM2.5, and added hour and month.</dd></div>
+            <div><dt>Machine learning models</dt><dd>A Random Forest with 30 trees and a maximum depth of 12, compared with linear regression.</dd></div>
+            <div><dt>Evaluation &amp; selection</dt><dd>Mean error was 2.35 µg/m³ on a random split, 3.21 on the last 60 days and 4.24 in cities the model had never seen. Linear regression’s errors were 9.50 to 13.26.</dd></div>
           </dl>
           <div class="links"><a class="demo-link" href="https://air-quality-prediction-dashboard-isx8qdwcwfxfar6li9ncx8.streamlit.app/">Open Streamlit demo ↗</a> <a href="https://github.com/nesaugust/air-quality-prediction-dashboard/blob/main/train_model.py">Modelling code ↗</a> 
 <a href="https://github.com/nesaugust/air-quality-prediction-dashboard">View code ↗</a></div>
@@ -238,7 +238,7 @@ section h2 { font-size: clamp(2.4rem, 5vw, 4rem); }
           <dl class="case">
             <div><dt>Problem</dt><dd>Course teams need to see recurring issues across Coursera reviews and trace each theme back to the comments that support it.</dd></div>
             <div><dt>Solution</dt><dd>Built a Databricks prototype that extracts multiple themes, sentiment and supporting quotes per review, with Power BI pages for trends, evidence and model evaluation.</dd></div>
-            <div><dt>Data analysed</dt><dd>Unit: written Coursera review linked to its course. The public project records 1099 reviews from held-out courses for baseline evaluation. The README does not report the full number of reviews processed.</dd></div>
+            <div><dt>Data analysed</dt><dd>Unit: written Coursera review linked to its course. The report covers 2,105 processed reviews from 414 courses. The baseline was tested on 99 reviews from held-out courses.</dd></div>
             <div><dt>Methodology</dt><dd>Built a Databricks ETL pipeline using PySpark and Delta tables. In Bronze, ingest and deduplicate raw Coursera review and course CSVs. In Silver, normalise review text, parse dates and ratings, redact email addresses and URLs, separate invalid records, and join course metadata. In Gold, validate the LLM-generated theme labels and check that each quoted excerpt appears in the cleaned review, then publish reporting tables for Power BI.</dd></div>
             <div><dt>Models</dt><dd>Use databricks-gpt-oss-120b for structured theme, sentiment and evidence extraction. Train a class-weighted one-vs-rest Logistic Regression baseline on TF-IDF unigram and bigram features. Split by course so the test set contains unseen courses.</dd></div>
             <div><dt>Evaluation</dt><dd>On 99 test reviews, the baseline achieved macro-F1 of 0.3824 and micro-F1 of 0.6469 against LLM-generated labels. General feedback had the highest per-theme F1 (0.85). These scores measure agreement with the LLM labels.</dd></div>
