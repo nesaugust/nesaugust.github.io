@@ -1,8 +1,8 @@
 # Agnes Jeni Makay | Data Analytics Portfolio
 
-I'm a data analyst and statistician based in Sydney, with over five years of experience in official statistics and a Master of Data Science and Decisions from UNSW. My projects cover data preparation, business reporting, predictive modelling and LLM evaluation.
+Data scientist and product analyst with five years of experience in government statistics and a Master of Data Science and Decisions from UNSW Sydney. My projects cover data preparation, business reporting, predictive modelling and LLM evaluation.
 
-I’m currently a Data Scientist and Product Analyst Intern at ORison Tech, where I evaluate LLM outputs, check the quality of AI-generated analyses, and contribute to dashboard design and product requirements.
+At Orison Tech, I check AI generated analysis by recalculating results independently and work with developers to fix what doesn’t match.
 
 [Visit the portfolio](https://nesaugust.github.io/)
 
